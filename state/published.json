@@ -1122,5 +1122,9 @@
   "2026-12-28:gold_intrinsic_night": {
     "messageId": 2261,
     "publishedAtTehran": "2026-12-28T21:21:06.817431+03:30"
+  },
+  "2026-12-29:gold_intrinsic_noon": {
+    "messageId": 2267,
+    "publishedAtTehran": "2026-12-29T12:20:19.579530+03:30"
   }
 }
